@@ -1,0 +1,38 @@
+/* CSS Variables */
+:root {
+  /* Breakpoints - for reference, use in media queries */
+  --bp-2: 20em; /* 320px */
+  --bp-3: 30em; /* 480px */
+  --bp-4: 40em; /* 640px */
+  --bp-5: 50em; /* 800px */
+  --bp-6: 60em; /* 960px */
+
+  /* Typefaces */
+  --font-canela: 'Canela Web', 'Times New Roman', serif;
+  --font-publico: 'Publico Text Web', Georgia, Times, serif;
+  --font-atlas: 'Atlas Grotesk Web', Helvetica, Arial, sans-serif;
+  --font-sans: var(--font-atlas);
+  --font-serif: var(--font-publico);
+  --font-mono: Menlo, Consolas, Monaco, 'Courier New', monospace;
+
+  /* Colors */
+  --color-black: #000;
+  --color-white: #fff;
+  --color-off-black: #282828;
+  --color-gray-dark: #5b5b5b;
+  --color-gray: #969696;
+  --color-gray-light: #c9c9c9;
+  --color-off-white: #f4f4f4;
+  --color-bg: #fff;
+  --color-fg: var(--color-off-black);
+  --color-primary: #f33;
+
+  /* Layout */
+  --column-width: 40rem;
+
+  /* Z-index */
+  --z-bottom: -100;
+  --z-middle: 0;
+  --z-top: 100;
+  --z-overlay: 1000;
+}

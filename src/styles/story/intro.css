@@ -1,0 +1,11 @@
+.intro__hed {
+  font-family: var(--font-canela);
+}
+
+.intro__dek {
+  font-family: var(--font-atlas);
+}
+
+.intro__byline {
+  font-family: var(--font-atlas);
+}

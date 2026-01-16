@@ -1,0 +1,29 @@
+/* Layout utilities */
+
+/* Clearfix */
+.clearfix {
+  overflow: hidden;
+  zoom: 1;
+}
+
+/* Flex grid utilities */
+.flex-grid {
+  display: flex;
+  flex-wrap: wrap;
+}
+
+/* Vertical centering */
+.center-flex {
+  display: flex;
+  align-items: center;
+}
+
+.center-absolute {
+  position: relative;
+}
+
+.center-absolute > * {
+  position: absolute;
+  top: 50%;
+  width: 100%;
+}

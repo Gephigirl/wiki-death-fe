@@ -1,0 +1,17 @@
+header.is-sticky {
+  position: sticky;
+  top: 0;
+  z-index: var(--z-top);
+}
+
+header.is-dark {
+  /* Add dark theme styles if needed */
+}
+
+.header__menu {
+  /* Add menu styles */
+}
+
+.header__toggle {
+  /* Add toggle button styles */
+}
